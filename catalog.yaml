@@ -145,3 +145,12 @@ catalog:
       across EC2 instance types. Results published to S3 static website.
     reference: https://github.com/stormreply/s3files-demo
     public: no
+  transform-demo:
+    id: 19
+    authors: berndherding
+    description: |
+      Providing and preparing an environment ready for AWS Transform 
+      Migration, using Discovery Tool for the fully automated picture.
+    reference: https://github.com/stormreply/transform-demo
+    public: yes
+
